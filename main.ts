@@ -34,3 +34,4 @@ console.log(`wrote ${outPath} (${written.length} chars, one line)`);
 // Revision note: the quoted advice stays first so the confession lands before the cost.
 // Second revision: funeral escalation is the cost that makes the confession memorable.
 // Revision note: kept the single-line constraint front and centre so the punchline lands without setup.
+// Fourth revision note: the one-liner stays a single sentence so the entry file reads as one frame; judged output unchanged.
