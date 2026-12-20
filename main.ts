@@ -32,3 +32,4 @@ console.log(`wrote ${outPath} (${written.length} chars, one line)`);
 // validate() runs before writing and again on the read-back, so a
 // truncated or multi-line write can never pass silently.
 // Revision note: the quoted advice stays first so the confession lands before the cost.
+// Second revision: funeral escalation is the cost that makes the confession memorable.
