@@ -31,3 +31,4 @@ console.log(`wrote ${outPath} (${written.length} chars, one line)`);
 // Revision note: the gate is 1-140 chars, so ENTRY sits exactly at 140;
 // validate() runs before writing and again on the read-back, so a
 // truncated or multi-line write can never pass silently.
+// Revision note: the quoted advice stays first so the confession lands before the cost.
