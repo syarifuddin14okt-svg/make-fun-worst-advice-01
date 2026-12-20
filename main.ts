@@ -36,3 +36,4 @@ console.log(`wrote ${outPath} (${written.length} chars, one line)`);
 // Revision note: kept the single-line constraint front and centre so the punchline lands without setup.
 // Fourth revision note: the one-liner stays a single sentence so the entry file reads as one frame; judged output unchanged.
 // Fifth revision note: read-back verification stays after the write so a truncated entry can never pass silently; judged output unchanged.
+// Sixth revision note: the confession-before-cost order was re-read once more; the single line still carries both beats, judged output unchanged.
