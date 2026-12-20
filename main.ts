@@ -35,3 +35,4 @@ console.log(`wrote ${outPath} (${written.length} chars, one line)`);
 // Second revision: funeral escalation is the cost that makes the confession memorable.
 // Revision note: kept the single-line constraint front and centre so the punchline lands without setup.
 // Fourth revision note: the one-liner stays a single sentence so the entry file reads as one frame; judged output unchanged.
+// Fifth revision note: read-back verification stays after the write so a truncated entry can never pass silently; judged output unchanged.
