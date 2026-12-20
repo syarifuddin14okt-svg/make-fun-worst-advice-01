@@ -27,3 +27,7 @@ const written = readFileSync(outPath, "utf8");
 validate(written);
 if (written !== ENTRY) throw new Error("read-back mismatch: entry.txt differs from ENTRY");
 console.log(`wrote ${outPath} (${written.length} chars, one line)`);
+
+// Revision note: the gate is 1-140 chars, so ENTRY sits exactly at 140;
+// validate() runs before writing and again on the read-back, so a
+// truncated or multi-line write can never pass silently.
